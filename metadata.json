@@ -1,0 +1,6 @@
+{
+  "name": "VYRO — Wear Your Identity",
+  "description": "Indian men's minimalist luxury streetwear storefront featuring heavyweight hoodies, structured outerwear, wide-leg trousers, and oversized essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

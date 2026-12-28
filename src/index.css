@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jet-black: #111111;
+  --color-off-white: #F5F3EE;
+  --color-warm-beige: #C8BBA8;
+  --color-charcoal-grey: #343434;
+  --color-pure-white: #FFFFFF;
+  --color-secondary-ink: #5F5E5B;
+  --color-surface-container: #F0EDED;
+  --color-surface-container-high: #EAE8E7;
+  --color-outline-variant: #E4E2E1;
+  --color-outline-mid: #747878;
+  --color-success: #1F5E3B;
+  --color-warning: #8A5A00;
+  --color-error: #BA1A1A;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-body: "Raleway", system-ui, -apple-system, sans-serif;
+  --font-title: "Raleway", system-ui, -apple-system, sans-serif;
+  --font-label: "Raleway", system-ui, -apple-system, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #111111;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
